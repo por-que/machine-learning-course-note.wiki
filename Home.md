@@ -1,4 +1,9 @@
 # 0-Get started
+## Applied area
+### Data mining
+### Computer vision
+### NLP
+### 机器人决策
 ## Major types of machine learning
 ### Supervised learning
 1. Regression (i.e. Prediction of housing price)
