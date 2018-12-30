@@ -1,4 +1,4 @@
-Learning a function that maps an input to an output based on training examples.__
+Learning a function that maps an input to an output based on training examples.
 # Category
 ## 1. Regression
 ### Predict results within a continuous output, map input variables to some continuous function, i.e. housing price prediction.
