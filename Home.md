@@ -5,7 +5,7 @@
 1. NLP (i.e. Man-machine conversation)
 1. Robot decision making (i.e. Robot opens the door by self)
 ## **Machine learning major theory classification**
-1. Supervised learning
+1. [Supervised learning](https://github.com/por-que/machine-learning-course-note.wiki.git)
 1. Deep learning
 1. Reinforcement learning
 
