@@ -1,10 +1,10 @@
 # 0-Get started
-## **Applied area**
+## Applied area
 1. Data mining (i.e. Medical area)
 1. Computer vision (i.e. Autonomous driving)
 1. NLP (i.e. Man-machine conversation)
 1. Robot decision making (i.e. Robot opens the door by self)
-## **Machine learning major theory classification**
+## Machine learning major theory classification
 1. [Supervised learning](https://github.com/por-que/machine-learning-course-note/wiki/Supervised-learning)
 1. Deep learning
 1. Reinforcement learning
@@ -15,3 +15,5 @@
 ***
 
 # 2-Programming language
+## Python
+## SQL
