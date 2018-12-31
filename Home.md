@@ -8,6 +8,7 @@
 1. [Supervised learning](https://github.com/por-que/machine-learning-course-note/wiki/Supervised-learning)
 1. Deep learning
 1. Reinforcement learning
+## [A visual introduction to machine learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
 ## Environment setup
 1. [Python](https://www.python.org/downloads/)
 1. [Anaconda (Python distribution/environment manager)](https://www.anaconda.com/download/)
