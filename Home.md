@@ -19,4 +19,5 @@
 # 2-Programming language
 ## Python
 1. [Syntax](https://docs.python.org/3/library/)
+1. [Course](https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000)
 ## SQL
