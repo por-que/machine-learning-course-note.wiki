@@ -16,4 +16,5 @@
 
 # 2-Programming language
 ## Python
+1. [Syntax](https://docs.python.org/3/library/)
 ## SQL
