@@ -11,6 +11,7 @@
 ## Environment setup
 1. [Python](https://www.python.org/downloads/)
 1. [Anaconda (Python distribution)](https://www.anaconda.com/download/)
+1. [Docker](https://hub.docker.com/editions/community/docker-ce-desktop-windows)
 ***
 # 1-Algorithms
 
