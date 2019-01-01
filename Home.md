@@ -27,4 +27,5 @@
 ***
 # 3-Database
 ## Data modelling
-1. Three levels: conceptual - logical - physical data model
+1. Three levels: Conceptual - logical - physical data model
+1. Sequence of creating table: From outward in, create the ends of the arrows before the beginnings of the arrows
