@@ -11,7 +11,8 @@
 ## [A visual introduction to machine learning](http://www.r2d3.us/)
 ## Environment setup
 1. [Python](https://www.python.org/downloads/)
-1. [Anaconda (Python distribution/environment manager)](https://www.anaconda.com/download/)
+1. [Anaconda (Python environment manager)](https://www.anaconda.com/download/)
+1. [Pandas (pip)](http://pandas.pydata.org/pandas-docs/stable/)
 1. [Docker](https://hub.docker.com/editions/community/docker-ce-desktop-windows)
 ***
 # 1-Algorithms
