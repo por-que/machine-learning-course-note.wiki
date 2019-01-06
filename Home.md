@@ -20,7 +20,7 @@
 # 2-Programming language
 ## Python
 1. [Syntax](https://docs.python.org/3/library/) or [Cookbook](https://python3-cookbook.readthedocs.io/zh_CN/latest/)
-1. Web
+1. [Web crawling](https://github.com/por-que/machine-learning-course-note/wiki/Web-crawling)
 ## SQL
 
 ***
