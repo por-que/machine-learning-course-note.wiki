@@ -10,9 +10,7 @@
 1. Reinforcement learning
 ## [A visual introduction to machine learning](http://www.r2d3.us/)
 ## Environment setup
-1. [Python](https://www.python.org/downloads/)
-1. [Anaconda (Python environment manager)](https://www.anaconda.com/download/)
-1. [Pandas (pip)](http://pandas.pydata.org/pandas-docs/stable/)
+1. [Python](https://www.python.org/downloads/) or [Anaconda (Python environment manager)](https://www.anaconda.com/download/)
 1. [Docker](https://hub.docker.com/editions/community/docker-ce-desktop-windows)
 ***
 # 1-Algorithms
@@ -21,9 +19,8 @@
 
 # 2-Programming language
 ## Python
-1. [Syntax](https://docs.python.org/3/library/)
-1. [Course](https://zhuanlan.zhihu.com/p/21332075)
-1. Function (def func_name() / call: from file_name import func_name)
+1. [Syntax](https://docs.python.org/3/library/) or [Cookbook](https://python3-cookbook.readthedocs.io/zh_CN/latest/)
+1. Web
 ## SQL
 
 ***
