@@ -14,6 +14,7 @@
 1. [Docker](https://hub.docker.com/editions/community/docker-ce-desktop-windows)
 ***
 # 1-Algorithms
+## Linear regression
 
 ***
 
