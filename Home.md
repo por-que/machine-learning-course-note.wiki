@@ -16,6 +16,10 @@
 # 1-Algorithms
 ## Linear regression with one variable
 ## Gradient descent
+## Linear algebra
+1. Matrix & vector
+1. Addition & subtraction & multiplication & division
+1. Inverse & transpose
 
 ***
 
