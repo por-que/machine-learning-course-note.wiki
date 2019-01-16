@@ -27,10 +27,7 @@
 ## Python
 1. [Syntax](https://docs.python.org/3/library/) or [Cookbook](https://python3-cookbook.readthedocs.io/zh_CN/latest/)
 1. [Web crawling](https://github.com/por-que/machine-learning-course-note/wiki/Web-crawling)
-## SQL
-
-***
-# 3-Database
-## Data modelling
-1. Three levels: Conceptual - logical - physical data model
-1. Sequence of creating table: From outward in, create the ends of the arrows before the beginnings of the arrows
+## Library
+1. [Pandas](https://s3.amazonaws.com/assets.datacamp.com/blog_assets/PandasPythonForDataScience.pdf)
+1. [NumPy](https://s3.amazonaws.com/assets.datacamp.com/blog_assets/Numpy_Python_Cheat_Sheet.pdf)
+1. [Matplotlib](https://s3.amazonaws.com/assets.datacamp.com/blog_assets/Python_Matplotlib_Cheat_Sheet.pdf)
